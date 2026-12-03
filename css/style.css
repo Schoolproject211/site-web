@@ -1,18 +1,26 @@
+:root {
+  color-scheme: light dark;
+}
+
 * {
   position: relative;
+  background-color: light-dark(white, #01040F);
 }
 
 header {
-  background-color: sandybrown;
+  background-color: light-dark(white, #FEC48B);
   color: black;
   font-family: Helvetica, sans-serif, Arial;
   position: sticky;
   display: flex;
   height: 6em;
+  border-radius: 3em;
 }
 
 .Titles {
   vertical-align: middle;
+  margin-left: 1em;
+  background-color: transparent;
 }
 
 nav {
@@ -23,7 +31,22 @@ nav {
   line-height: 3em;
   gap: 1em;
   padding: 1.5em;
+  height: 3em;
+  background-color: transparent;
+}
 
+button {
+  display: inline-flex;
+  padding: 0em;
+  border: 0;
+  border-radius: 2em;
+  height: 2.5rem;
+  margin: 0.25rem;
+  background-color: transparent;
+}
+
+.mode-icon {
+  background-color: transparent;
 }
 
 a {
@@ -53,4 +76,7 @@ a:hover {
 
 p {
   line-height: 30em;
+  color: white;
+  margin-left: 6em;
+  margin-right: 6em;
 }
