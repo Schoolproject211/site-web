@@ -16,13 +16,13 @@ document.addEventListener("DOMContentLoaded", (event) => {
       if(theme == 'light' || darkMode == "false"){
         document.documentElement.style.colorScheme = "dark";
         image.src = 'https://cdn-icons-png.flaticon.com/512/9580/9580328.png';
-        image2.src = '/images/GitHub_Invertocat_Black.svg';
+        image2.src = 'https://raw.githubusercontent.com/Schoolproject211/site-web/58816fe411e7911afa6d15ab2e22751b31161a38/images/GitHub_Invertocat_Black.svg';
         document.cookie = "darkMode=true; max-age=31536000";
       }
       else{
         document.documentElement.style.colorScheme = "light";
         image.src = "https://cdn-icons-png.flaticon.com/512/9580/9580357.png";
-        image2.src = '/images/GitHub_Invertocat_White.svg';
+        image2.src = 'https://raw.githubusercontent.com/Schoolproject211/site-web/58816fe411e7911afa6d15ab2e22751b31161a38/images/GitHub_Invertocat_White.svg';
         document.cookie = "darkMode=false; max-age=31536000";
       }
   };
@@ -32,11 +32,11 @@ document.addEventListener("DOMContentLoaded", (event) => {
     if (darkMode == "true"){
       document.documentElement.style.colorScheme = "dark";
       image.src = 'https://cdn-icons-png.flaticon.com/512/9580/9580328.png';
-      image2.src = '/images/GitHub_Invertocat_Black.svg';
+      image2.src = 'https://raw.githubusercontent.com/Schoolproject211/site-web/58816fe411e7911afa6d15ab2e22751b31161a38/images/GitHub_Invertocat_Black.svg';
     }else{
       document.documentElement.style.colorScheme = "light";
       image.src = "https://cdn-icons-png.flaticon.com/512/9580/9580357.png";
-      image2.src = '/images/GitHub_Invertocat_White.svg';
+      image2.src = 'https://raw.githubusercontent.com/Schoolproject211/site-web/58816fe411e7911afa6d15ab2e22751b31161a38/images/GitHub_Invertocat_White.svg';
     }
   };
 
