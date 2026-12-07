@@ -1,0 +1,40 @@
+document.addEventListener("DOMContentLoaded", => {
+  const btn = document.querySelector('button');
+  const image = document.querySelector('.img');
+  const image2 = document.querySelector('.img2');
+
+  function ChangeTheme() {
+    let theme = document.documentElement.style.colorScheme;
+      if(theme == null){
+          if(window.matchMedia("(prefers-color-scheme:dark)").matches){
+              document.documentElement.style.colorScheme = "light"; 
+          }
+          document.documentElement.style.colorScheme = "dark";
+          
+      }
+      else{
+          document.documentElement.style.colorScheme = (theme == "light")? "dark": "light";
+      }
+    console.log('themeworked')
+  };
+
+  function switchImage1() {
+    if (document.documentElement.style.colorScheme = "light") {
+      image.src = 'https://cdn-icons-png.flaticon.com/512/9580/9580328.png';
+    } else {
+      image.src = 'https://cdn-icons-png.flaticon.com/512/9580/9580357.png';
+    }
+    console.log('img1')
+  };
+
+  function switchImage2() {
+    if (document.documentElement.style.colorScheme = "light") {
+      image2.src = '/images/GitHub_Invertocat_Black.svg';
+    } else {
+      image2.src = '/images/GitHub_Invertocat_White.svg';
+    }
+    console.log('img2')
+  };
+
+  btn.addEventListener("click",() => { switchImage1(); switchImage2(); ChangeTheme() });
+});

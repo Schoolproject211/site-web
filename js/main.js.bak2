@@ -1,0 +1,48 @@
+document.addEventListener("DOMContentLoaded", (event) => {
+  const btn = document.querySelector('button');
+  const image = document.querySelector('.img');
+  const image2 = document.querySelector('.img2');
+
+  function ChangeTheme() {
+    let theme = document.documentElement.style.colorScheme;
+    if(theme == '<empty string>'){
+      if(window.matchMedia("(prefers-color-scheme:dark)").matches){
+        document.documentElement.style.colorScheme = "light";
+        document.documentElement.style.image.src = 'https://cdn-icons-png.flaticon.com/512/9580/9580328.png';
+        image2.src = '/images/GitHub_Invertocat_Black.svg'
+        console.log('1')
+        }
+        document.documentElement.style.colorScheme = "dark";
+        document.documentElement.style.image = 'https://cdn-icons-png.flaticon.com/512/9580/9580328.png';
+        document.documentElement.style.image2 = '/images/GitHub_Invertocat_Black.svg'
+        console.log('2')
+      }
+      else{
+        document.documentElement.style.colorScheme = (theme == "light")? "dark": "light";
+        document.documentElement.style.image = (image == 'https://cdn-icons-png.flaticon.com/512/9580/9580328.png')? "https://cdn-icons-png.flaticon.com/512/9580/9580357.png": "https://cdn-icons-png.flaticon.com/512/9580/9580328.png";
+        document.documentElement.style.image2 = (image2 == '/images/GitHub_Invertocat_Black.svg')? "/images/GitHub_Invertocat_Black.svg": "/images/GitHub_Invertocat_White.svg";
+        console.log('3')
+      }
+    console.log('themeworked')
+  };
+
+  function switchImage1() {
+    if (document.documentElement.style.colorScheme = "light") {
+      image.src = 'https://cdn-icons-png.flaticon.com/512/9580/9580328.png';
+    } else {
+      image.src = 'https://cdn-icons-png.flaticon.com/512/9580/9580357.png';
+    }
+    console.log('img1')
+  };
+
+  function switchImage2() {
+    if (document.documentElement.style.colorScheme = "light") {
+      image2.src = '/images/GitHub_Invertocat_Black.svg';
+    } else {
+      image2.src = '/images/GitHub_Invertocat_White.svg';
+    }
+    console.log('img2')
+  };
+
+  btn.addEventListener("click", ChangeTheme);
+});
