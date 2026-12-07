@@ -108,7 +108,7 @@ p {
 }
 
 footer {
-  height: 10rem;
+  height: 8rem;
   position: fixed;
   display: flex;
   bottom: 0;
@@ -137,7 +137,7 @@ footer {
 }
 
 .img2 {
-  width: 3rem;
+  width: 2.5rem;
   border: 0;
   border-radius: 5rem;
   background-color: transparent;
