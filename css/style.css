@@ -8,23 +8,33 @@
 }
 
 header {
-  background-color: light-dark(gray, #FEC48B);
+  background-color: #FEC48B;
   color: light-dark(black, black);
-  font-family: Helvetica, sans-serif, Arial;
+  font-family: inter, Helvetica, sans-serif, Arial;
   position: sticky;
   display: flex;
   top: 1em;
   height: 6em;
   border-radius: 3em;
+  z-index: 1;
 }
 
 .acceuil {
-  background-color: gray;
+  background-color: #8BC5FE;
   height: 3em;
   left: 0.4em;
   line-height: 3em;
   border-radius: 1em;
   margin: 1.5em;
+}
+
+.acceuil:hover {
+  background-color: #8B8BFE;
+}
+
+.home {
+  padding-top: 1em;
+  padding-bottom: 1em;
 }
 
 h3 {
@@ -71,28 +81,26 @@ button {
 }
 
 a {
+  color: light-dark(black, white);
   text-align: center;
-  background-color: gray;
+  background-color: #8BC5FE;
   color: blue;
   border-radius: 1em;
   padding-left: 1em;
   padding-right: 1em;
+  text-decoration: none;
 }
 
 a:visited {
-  color: blue;
+  color: light-dark(black, white);
 }
 
 a:focus {
-  background-color: darkgreen;
-}
-
-a:active {
-  background-color: orangered;
+  background-color: #8B8BFE;
 }
 
 a:hover {
-  background-color: blanchedalmond;
+  background-color: #8B8BFE;
 }
 
 p {
@@ -100,35 +108,42 @@ p {
 }
 
 .text {
-  line-height: 3em;
-  color: white;
+  line-height: 2em;
+  color: light-dark(black, white);
   margin-left: 6em;
   margin-right: 6em;
   margin-top: 15em;
 }
 
+li {
+  line-height: 3rem;
+  color: light-dark(black, white);
+  margin-left: 4rem;
+  margin-right: 6rem;
+}
+
 footer {
-  height: 8rem;
+  height: 4rem;
   position: fixed;
   display: flex;
   bottom: 0;
   right: 0;
   left: 0;
-  background-color: light-dark(brown, orange);
+  background-color: #9D4E01;
 }
 
 .infos {
-  line-height: 3em;
-  left: 2em;
-  top: 1em;
-  height: 4em;
+  position: absolute;
+  line-height: 1em;
+  left: 3.5em;
+  bottom: 0.5em;
   background-color: transparent;
   color: #000;
 }
 
 .github {
   background-color: transparent;
-  left: 2em;
+  left: 1.5em;
   bottom: 1em;
   position: absolute;
   padding: 0;
@@ -136,9 +151,35 @@ footer {
   border-radius: 5rem;
 }
 
+.github:hover {
+  background-color: unset;
+}
+
 .img2 {
-  width: 2.5rem;
+  width: 1.5rem;
   border: 0;
   border-radius: 5rem;
   background-color: transparent;
+}
+
+.biblio {
+  position: absolute;
+  right: 1em;
+  bottom: 0.5em;
+  line-height: 3em;
+  color: light-dark(black, white)
+}
+
+.links {
+  color: light-dark(darkblue, deepskyblue);
+  background-color: unset;
+  padding: 0;
+}
+
+.links:visited {
+  color: light-dark(darkblue, deepskyblue);
+}
+
+.links:hover {
+  background-color: unset;
 }

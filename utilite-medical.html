@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" style="color-scheme: light;">
   <head>
-    <title>L'IA au domaine medical</title>
+    <title>L'IA, une aide ou un probleme</title>
     <meta charset="utf-8">
-    <meta name="description" content="Qu'elles sont les avantage et desavantage de l'utilisation de l'ia dans le domaine medical">
+    <meta name="description" content="Qu'elles sont les avantage et desavantage de l'utilisation de l'ia">
 
     <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
     <link rel="stylesheet" type="text/css" href="css/style.css">
@@ -12,20 +12,39 @@
 
   <body>
     <header>
-      <h1 class="Titles">L'IA dans nos hopital</h1>
+      <span class="acceuil">
+        <a class="home" href="index.html">Acceuil</a>
+      </span>
+      <h1 class="Titles">Comment l'IA pourrait aider la situation medicale actuelle</h1>
       <nav>
-        <button class="mode"><image class="mode-icon-light" src="https://cdn-icons-png.flaticon.com/512/9580/9580357.png" alt="light mode icon"></button>
-        <a href="index.html">acceuil</a>
-        <p>L'imapct de l l'IA;</p>
-        <a href="utilite-ecole.html">a l'ecole</a>
+        <button class="mode"><image class="img" src="https://cdn-icons-png.flaticon.com/512/9580/9580357.png" alt="mode icon"></button>
+        <h3>L'impact de l l'IA</h3>
+        <a href="utilite-ecole.html">à l'ecole</a>
         <a href="utilite-recherche.html">en recherche</a>
-        <a href="utilite-medical.html">au domaine medical</a>
+        <a style="background-color: #0154A7" href="utilite-medical.html">au domaine medical</a>
       </nav>
     </header>
     <section>
-      <p>Apres avoir fait beaucoup de recherche, j'ai atteint un concensus:...<br><br><br><br><br><br><br><br><br><br><br><br>mot</p>
+      <p class="text" style="margin-top:10em" >Actuellement, le cout de la santé explose mondialement. Il y a un manque de personnel, causant les files d’attente s’allonger. Dans certain pays, il peut être très difficile et couteux d’avoir accès à un hôpital et les infrastructures sont occasionnellement inadéquate, et donc ne peuvent pas offrir les soins nécessaires. L’IA peut aider à régler ses problèmes. Elle pourrait traiter beaucoup d’informations, tel que l’historique médical du patient, les résultats de tests qu’il aurait passés, analyser de possibles traitements en réponse aux diagnostiques de ses derniers, et finalement créer un traitement personnalisé au patient. Elle assisterait un professionnel de la santé, et pourrait surveiller en temps réel des informations, telle que le taux de glycémie ou autre afin de détecter plus rapidement de possibles complications. Un des plus gros points fort de l’IA est sa capacité à détecter des paternes dans énormes ensembles de donnés.</p>
+      <br><br><br>
+      <ul>
+        <li>les données sont dans des formats différents, parfois non structuré et peut contenir des photos ou vidéo<ul><li>Des stratégies afin de régler ce problème existent déjà, telle que « Artificial Intelligence Modern Data Platform », qui gère des informations structurées et non structurées, et peut ainsi harmoniser le format utilisé, améliorant la consistance et la précision des IA utilisées après.</li></ul></li>
+        <li>Toutes les données recueillies prennent des térabits de stockage, et demandent des centres de données immenses <ul><li>Plusieurs pistes de solution, mais avec des compromis trop gros (trop chère, trop complexe, confidentialité, etc.)</li></ul></li>
+        <li>L'énorme quantité de données en temps réel est si haute que les techniques habituelles utilisant le “Cloud” ont trop de latence<ul><li>Il serait possible d’utiliser un mélange de traitement de données utilisant le “Cloud” et sur des serveurs locaux, permettant de régler le problème de latence sans trop augmenter les ressources nécessaires</li></ul></li>
+        <li>Habituellement, les IA fonctionnent comme des “boîtes noires”, dans le sens où il est difficile de savoir comment elles fonctionnent exactement et comment elles arrivent à ces résultats. Cela rendrait difficile de confirmer les résultats de l’IA, et ne mettrait pas en confiance les employés du domaine médical et ses clients<ul><li>Des IA ont été créées avec comme seul objectif de comprendre comment ces IA arrivent à ces résultats, diagnostiques ou autres</li></ul></li>
+        <li>Le domaine médical est en constant changement et progrès. Une IA doit pouvoir être capable de suivre ce progrès, afin de ne pas donner des informations dépassées<ul><li>Des techniques d’apprentissage continu ont été introduites, permettant aux IA de s’adapter et de s'améliorer en temps réel. Malheureusement, cela crée un autre problème : les IA peuvent parfois oublier les anciennes informations en apprenant de nouvelles informations. Plusieurs solutions à ce problème existent déjà</li></ul></li>
+        <li>Une IA peut-être biaisée, à cause des données qui l’ont formée ou simplement de son code. Le domaine médical doit aussi respecter la confidentialité du client, et s’assurer que rien ne fuite<ul><li>Il existe des manières de mitiger le biais d’une IA. Il serait aussi possible d’anonymiser et d’encrypter les données. Il faudrait aussi mettre en place des règles afin de bien définir les rôles de chaque employé interagissant avec l’IA</li></ul></li>
+      </ul>
+      <br><br><br><br>
     </section>
   </body>
+  <footer>
+    <a class='github' href="https://github.com/Schoolproject211/site-web"><img class="img2" src="images/GitHub_Invertocat_White.svg" alt="Github Icon linking to my repository"></a>
+    <div class="infos">
+      <p>Un site web fait par Youssef Khadiri pour son projet personnel fait 100% à la main.</p>
+    </div>
+    <a class='biblio' href="bilio.html">Bibliographie</a>
+  </footer>
 </html>
 
 <!-- etet -->
